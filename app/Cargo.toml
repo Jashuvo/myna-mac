@@ -1,0 +1,32 @@
+[package]
+name = "myna"
+version = "1.5.0"
+edition = "2021"
+license = "MIT"
+description = "Records one Mac app with its sound, from the menu bar"
+publish = false
+
+[[bin]]
+name = "Myna"
+path = "src/main.rs"
+
+[dependencies]
+myna-core = { path = "../core" }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+objc2 = { version = "0.6.5", features = ["exception"] }
+block2 = "0.6.2"
+dispatch2 = "0.3.1"
+objc2-foundation = "0.3.2"
+objc2-app-kit = "0.3.2"
+objc2-core-foundation = "0.3.2"
+objc2-core-graphics = "0.3.2"
+objc2-core-media = "0.3.2"
+objc2-core-video = "0.3.2"
+objc2-core-audio-types = "0.3.2"
+objc2-audio-toolbox = "0.3.2"
+objc2-video-toolbox = "0.3.2"
+objc2-screen-capture-kit = "0.3.2"
+objc2-application-services = "0.3.2"
+objc2-quartz-core = "0.3.2"
+objc2-service-management = "0.3.2"

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FF7A66"/><stop offset="1" stop-color="#D92B2B"/></linearGradient>
+    <linearGradient id="ink" x1="0" y1="0" x2="0.3" y2="1"><stop offset="0" stop-color="#3B2F33"/><stop offset="1" stop-color="#17110F"/></linearGradient>
+    <linearGradient id="chest" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7A4B36"/><stop offset="1" stop-color="#53301F"/></linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFD65A"/><stop offset="1" stop-color="#F5A400"/></linearGradient>
+    <linearGradient id="gold2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F0A000"/><stop offset="1" stop-color="#D98700"/></linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".65"/><stop offset="0.45" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <filter id="soft" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="20"/></filter>
+    <clipPath id="bird"><path d="M150 1010 C 150 800 190 700 214 560 C 236 380 330 268 470 268 C 610 268 690 372 684 494 C 680 600 640 660 640 760 C 640 860 700 920 720 1010 Z"/></clipPath>
+    <clipPath id="tile"><rect x="100" y="100" width="824" height="824" rx="186"/></clipPath>
+  </defs>
+  <rect x="100" y="100" width="824" height="824" rx="186" fill="url(#bg)"/>
+  <g clip-path="url(#tile)"><g transform="translate(-6 90) scale(0.91)">
+    <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="30">
+      <path d="M850 424 A 120 120 0 0 1 850 584" opacity=".95"/>
+      <path d="M912 372 A 200 200 0 0 1 912 636" opacity=".55"/>
+    </g>
+    <path d="M150 1010 C 150 800 190 700 214 560 C 236 380 330 268 470 268 C 610 268 690 372 684 494 C 680 600 640 660 640 760 C 640 860 700 920 720 1010 Z" fill="#000" opacity=".28" filter="url(#soft)" transform="translate(10 26)"/>
+    <path d="M150 1010 C 150 800 190 700 214 560 C 236 380 330 268 470 268 C 610 268 690 372 684 494 C 680 600 640 660 640 760 C 640 860 700 920 720 1010 Z" fill="url(#chest)"/>
+    <path clip-path="url(#bird)" d="M120 660 L 120 200 L 760 200 L 760 640 C 620 770 330 790 120 660 Z" fill="url(#ink)"/>
+    <path d="M610 516 L 786 512 Q 800 516 790 526 C 750 568 700 590 628 586 Z" fill="url(#gold2)"/>
+    <path d="M600 376 C 690 380 768 424 804 478 Q 810 492 794 494 L 600 512 Z" fill="url(#gold)"/>
+    <path d="M388 470 C 396 392 470 350 548 366 C 612 380 662 420 668 470 C 640 520 560 548 486 540 C 420 534 384 512 388 470 Z" fill="url(#gold)"/>
+    <circle cx="540" cy="448" r="66" fill="#fff"/>
+    <circle cx="540" cy="448" r="42" fill="#E5322D"/>
+  </g></g>
+  <rect x="103" y="103" width="818" height="818" rx="183" fill="none" stroke="url(#rim)" stroke-width="6"/>
+</svg>

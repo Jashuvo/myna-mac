@@ -1,0 +1,9 @@
+[package]
+name = "myna-core"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "The part of Myna that decides, without anything of macOS in it"
+publish = false
+
+[dependencies]

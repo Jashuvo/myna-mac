@@ -1,0 +1,118 @@
+Libraries in Myna
+
+Myna contains the open-source Rust libraries below. Where a library offers a choice of licences, it is used under
+the MIT licence. Apple's frameworks and symbols are part of macOS and are not in this project.
+
+bitflags 2.13.3  (MIT OR Apache-2.0)  https://github.com/bitflags/bitflags
+block2 0.6.2  (MIT)  https://github.com/madsmtm/objc2
+dispatch2 0.3.1  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+libc 0.2.192  (MIT OR Apache-2.0)  https://github.com/rust-lang/libc
+objc2 0.6.5  (MIT)  https://github.com/madsmtm/objc2
+objc2-app-kit 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-application-services 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-audio-toolbox 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-av-foundation 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-cloud-kit 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-audio 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-audio-types 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-data 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-foundation 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-graphics 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-image 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-media 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-services 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-text 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-core-video 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-encode 4.1.0  (MIT)  https://github.com/madsmtm/objc2
+objc2-exception-helper 0.1.1  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-foundation 0.3.2  (MIT)  https://github.com/madsmtm/objc2
+objc2-io-surface 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-metal 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-quartz-core 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-screen-capture-kit 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-security 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-service-management 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-uniform-type-identifiers 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+objc2-video-toolbox 0.3.2  (Zlib OR Apache-2.0 OR MIT)  https://github.com/madsmtm/objc2
+The Rust standard library  (MIT OR Apache-2.0)  https://github.com/rust-lang/rust, copyright The Rust Project contributors
+
+----------------------------------------------------------------------------------------------------
+
+MIT License, for the libraries that come without a text of their own:
+
+Copyright 2026 Mads Marquart: block2, dispatch2, objc2, objc2-app-kit, objc2-application-services, objc2-audio-toolbox, objc2-av-foundation, objc2-cloud-kit, objc2-core-audio, objc2-core-audio-types, objc2-core-data, objc2-core-foundation, objc2-core-graphics, objc2-core-image, objc2-core-media, objc2-core-services, objc2-core-text, objc2-core-video, objc2-encode, objc2-exception-helper, objc2-foundation, objc2-io-surface, objc2-metal, objc2-quartz-core, objc2-screen-capture-kit, objc2-security, objc2-service-management, objc2-uniform-type-identifiers, objc2-video-toolbox
+
+Copyright The Rust Project contributors: the Rust standard library
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the Software without restriction, including without limitation the
+rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the
+Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR
+COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+----------------------------------------------------------------------------------------------------
+
+bitflags
+
+Copyright (c) 2014 The Rust Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.
+
+----------------------------------------------------------------------------------------------------
+
+libc
+
+Copyright (c) The Rust Project Developers
+
+Permission is hereby granted, free of charge, to any
+person obtaining a copy of this software and associated
+documentation files (the "Software"), to deal in the
+Software without restriction, including without
+limitation the rights to use, copy, modify, merge,
+publish, distribute, sublicense, and/or sell copies of
+the Software, and to permit persons to whom the Software
+is furnished to do so, subject to the following
+conditions:
+
+The above copyright notice and this permission notice
+shall be included in all copies or substantial portions
+of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF
+ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED
+TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT
+SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR
+IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER
+DEALINGS IN THE SOFTWARE.

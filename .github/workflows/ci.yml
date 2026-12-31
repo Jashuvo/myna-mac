@@ -1,0 +1,24 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  tests:
+    name: Tests of the core
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - run: cargo test --locked -p myna-core
+      - run: gcc -O1 -w mic/test.c -o /tmp/mic-test -lm && /tmp/mic-test
+  app:
+    name: Build the Mac app
+    runs-on: macos-26
+    steps:
+      - uses: actions/checkout@v6
+      - run: rustup toolchain install stable --profile minimal && rustup default stable
+      - run: scripts/build-app.sh

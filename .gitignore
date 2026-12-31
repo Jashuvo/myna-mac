@@ -1,0 +1,31 @@
+# What a build makes
+target/
+build/
+*.app/
+*.dmg
+*.zip
+
+# Keys, certificates and passwords. None of these ever belongs in this repository.
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.crt
+*.der
+*.keystore
+*.jks
+*.mobileprovision
+*.certSigningRequest
+signing/
+secrets/
+.env
+.env.*
+keystore.properties
+local.properties
+
+# The computer's own
+.DS_Store
+.idea/
+.vscode/
+*.swp
