@@ -1,10 +1,40 @@
+![Myna: record one app, and nothing else on your screen](docs/pictures/banner.png)
+
 # Myna
 
-<img src="docs/icon.png" width="96" alt="Myna's icon">
+[![Tests](https://github.com/Jashuvo/myna-mac/actions/workflows/ci.yml/badge.svg)](https://github.com/Jashuvo/myna-mac/actions)
+![macOS: 14 or later](https://img.shields.io/badge/macOS-14_or_later-black)
+![Rust: Apple controls](https://img.shields.io/badge/Rust-Apple_controls-b7410e)
+![Chips: Apple only](https://img.shields.io/badge/Chips-Apple_only-555)
+[![Licence: MIT](https://img.shields.io/badge/licence-MIT-blue)](LICENSE)
 
-Records **one app** on your Mac, its picture and its sound, from the menu bar. The app can be behind other windows or out of sight, and you go on with your work.
+[Screenshots](#screenshots) · [What it does](#what-it-does) · [Ask first](#ask-before-you-record) · [Status](#status) · [Build it](#build-it)
 
-Written in Rust on Apple's own frameworks. Recordings are ordinary MP4 films, and they stay on your Mac.
+Records **one app** on your Mac, its picture and its sound, from the menu bar. The app can be behind other windows or out of sight, and you go on with your work. Recordings are ordinary MP4 films, and they stay on your Mac.
+
+| Who it is for | What you get |
+|---|---|
+| You want to keep a webinar or a lesson | A film of that window only, without your other windows or notifications |
+| You need quiet while it records | The app muted for you, with its sound still going into the film |
+| You look for one moment later | Marks you set while recording, as chapters |
+
+## How it works
+
+```mermaid
+flowchart LR
+  A[Pick one app] --> B[Its window]
+  A --> C[Its sound]
+  B --> D[Encoder on your Mac]
+  C --> D
+  M[Marks you set] --> D
+  D --> E["MP4 film in your Movies folder"]
+```
+
+## Screenshots
+
+![Myna's panel four times: picking an app, recording, muted for the person, and in dark colours](docs/pictures/1-panel.png)
+
+This is Myna's own panel on a Mac. The call, its people and the recording in it are made up: nothing was recorded for these pictures.
 
 ## What it does
 
@@ -33,7 +63,7 @@ Myna doesn't tell the others in a call that you are recording. In many places th
 
 Please read this before you rely on it.
 
-- **1.5.0, the version here,** passes its 59 tests and builds with Apple's tools on macOS 27, but nobody has opened it on a real Mac yet. Not tried, therefore: muting for yourself, adding a second sound and the silent microphone.
+- **1.5.0, the version here,** passes its 59 tests and builds with Apple's tools on macOS 27, but nobody has recorded with it yet. Its panel has been opened on one Mac with macOS 27, in a test copy with a made-up call, which is where the pictures come from. Not tried: recording itself, muting for yourself, adding a second sound and the silent microphone.
 - **1.0.0 to 1.1.1** ran on one Mac with an Apple chip and macOS 27. Picture and saving worked. The sound of a browser was missing, which 1.2.0 set out to fix.
 - Recording a real Zoom meeting from start to end has not been checked.
 - Only Apple chips so far.
