@@ -63,7 +63,7 @@ Myna doesn't tell the others in a call that you are recording. In many places th
 
 Please read this before you rely on it.
 
-- **1.5.0, the version here,** passes its 59 tests and builds with Apple's tools on macOS 27, but nobody has recorded with it yet. Its panel has been opened on one Mac with macOS 27, in a test copy with a made-up call, which is where the pictures come from. Not tried: recording itself, muting for yourself, adding a second sound and the silent microphone.
+- **1.5.0, the version here,** passes its 59 tests and builds with Apple's tools on macOS 27, and has made real recordings on one Mac with an Apple chip and macOS 27, the longest almost two hours. Its log shows that sound arrived in them, that muting for yourself was used, and that a second sound was added once. The silent microphone has not been checked.
 - **1.0.0 to 1.1.1** ran on one Mac with an Apple chip and macOS 27. Picture and saving worked. The sound of a browser was missing, which 1.2.0 set out to fix.
 - Recording a real Zoom meeting from start to end has not been checked.
 - Only Apple chips so far.
